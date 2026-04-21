@@ -3,17 +3,17 @@ import React, { useState } from "react";
 const Calculator = () => {
   const [input, setInput] = useState("");
 
-  const handleClick = (value) => {
-      if (value === "=") {
-        setInput(eval(input).toString())
-      } else if (value === "c") {
-        setInput("")
-      } else {
-        setInput(input + value)
-      }
-
-  };
   
+  const handleClick = (value) => {
+    if (value === "=") {
+      setInput(eval(input).toString());
+    } else if (value === "c") {
+      setInput("");
+    } else {
+      setInput(input + value)
+    }
+  };
+
   const buttons = [
     "c",
     "+/-",
@@ -22,7 +22,7 @@ const Calculator = () => {
     "7",
     "8",
     "9",
-    "x",
+    "*",
     "4",
     "5",
     "6",
